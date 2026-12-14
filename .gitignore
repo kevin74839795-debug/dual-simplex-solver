@@ -1,0 +1,16 @@
+# Archivos generados por PyInstaller (se recrean con el comando de compilación)
+build/
+dist/
+*.exe
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

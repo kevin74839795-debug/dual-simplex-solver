@@ -1,0 +1,5 @@
+# Dependencias OPCIONALES para exportar resultados.
+# El programa funciona sin ellas (usa solo la librería estándar + tkinter),
+# pero sin estas librerías no podrá exportar a Excel ni a PDF.
+openpyxl
+reportlab
